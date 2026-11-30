@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5Cs | MyGlobalHeartHub</title>
+
+<style>
+:root {
+    --primary: #800000;
+    --blue: #4682B4;
+    --background: #f4f6f9;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: #263238;
+}
+
+header {
+    background: var(--primary);
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    font-size: 2.2rem;
+}
+
+header p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 0 18px;
+}
+
+.back {
+    display: inline-block;
+    margin-bottom: 25px;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+h2 {
+    color: var(--primary);
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.documents {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: var(--white);
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000012;
+    border-top: 4px solid var(--blue);
+}
+
+.card.featured {
+    border-top-color: var(--primary);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: var(--primary);
+}
+
+.card p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 16px;
+    background: var(--blue);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.featured a {
+    background: var(--primary);
+}
+
+.card a:hover {
+    opacity: 0.85;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    font-size: 0.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📚 The 5Cs Collection</h1>
+    <p>A dedicated knowledge and research library</p>
+    <p>MyGlobalHeartHub</p>
+</header>
+
+<main class="container">
+
+<a class="back" href="/">← Back to Dashboard</a>
+
+<h2>Featured Document</h2>
+
+<div class="documents">
+
+    <article class="card featured">
+        <h3>5Cs – Main Document</h3>
+        <p>The principal 5Cs document.</p>
+        <a href="5cs.pdf" target="_blank">📄 Open PDF</a>
+    </article>
+
+</div>
+
+<h2>5Cs Documents</h2>
+
+<div class="documents">
+
+    <article class="card">
+        <h3>5Cs – Part 1</h3>
+        <a href="5cs1.pdf" target="_blank">📄 Open PDF</a>
+    </article>
+
+    <article class="card">
+        <h3>5Cs – Part 2</h3>
+        <a href="5cs2.pdf" target="_blank">📄 Open PDF</a>
+    </article>
+
+    <article class="card">
+        <h3>5Cs – Part 3</h3>
+        <a href="5cs3.pdf" target="_blank">📄 Open PDF</a>
+    </article>
+
+    <article class="card">
+        <h3>5Cs – Figures</h3>
+        <a href="5cfig.pdf" target="_blank">📄 Open PDF</a>
+    </article>
+
+</div>
+
+<h2>Related Papers and Documents</h2>
+
+<div class="documents">
+
+    <article class="card">
+        <h3>New Document</h3>
+        <a href="new.pdf" target="_blank">📄 Open PDF</a>
+    </article>
+
+    <article class="card">
+        <h3>New Document 1</h3>
+        <a href="new1.pdf" target="_blank">📄 Open PDF</a>
+    </article>
+
+    <article class="card">
+        <h3>Research Paper</h3>
+        <a href="paper.pdf" target="_blank">📄 Open PDF</a>
+    </article>
+
+    <article class="card">
+        <h3>Research Paper 1</h3>
+        <a href="paper1.pdf" target="_blank">📄 Open PDF</a>
+    </article>
+
+    <article class="card">
+        <h3>Research Paper 2</h3>
+        <a href="paper2.pdf" target="_blank">📄 Open PDF</a>
+    </article>
+
+</div>
+
+</main>
+
+<footer>
+    MyGlobalHeartHub · Science · Heart · Genetics · AI · Humanity
+</footer>
+
+</body>
+</html>
